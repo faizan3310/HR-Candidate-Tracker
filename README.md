@@ -72,8 +72,7 @@ Make sure you have the following installed on your system:
 
 # First, clone the project from GitHub:
 
-  git clone [https://github.com/faizan3310/CoderTrails-Project.git](https://github.com/faizan3310/CoderTrails-Project.git)
-  cd CoderTrails-Project
+  git clone <projectURl>
 
 ### 2. Environment variable setup
 # .env file for the backend
