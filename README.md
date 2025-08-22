@@ -108,4 +108,12 @@ npm install
 # To start the frontend development server:
   Navigate to the /frontend directory and run: npm start
 
-
+### NOTE: While uploading an excel file it should mandatory have following columns in same casing
+  - Name 
+  - Phone
+  - Email
+  - Experience
+  - Skills 
+  - Location
+  - Status
+  - Notes 
