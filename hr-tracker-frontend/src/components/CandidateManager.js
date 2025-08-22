@@ -221,15 +221,15 @@ const CandidateManager = () => {
         </div>
       )}
 
-      {/* Table */}
-      <div className="candidates-table">
+      {/* Table with horizontal scroll */}
+      <div className="candidates-table" style={{ overflowX: 'auto' }}>
         {loading ? (
           <div className="loading">Loading candidates...</div>
         ) : (
-          <table>
+          <table style={{ minWidth: '1200px' }}>
             <thead>
               <tr>
-                <th>
+                <th style={{ minWidth: '50px' }}>
                   <input
                     type="checkbox"
                     checked={candidates.length > 0 && selectedCandidates.length === candidates.length}
@@ -240,15 +240,15 @@ const CandidateManager = () => {
                     }
                   />
                 </th>
-                <th>Name</th>
-                <th>Email</th>
-                <th>Phone</th>
-                <th>Experience</th>
-                <th>Skills</th>
-                <th>Location</th>
-                <th>Status</th>
-                <th>Notes</th>
-                <th>Actions</th>
+                <th style={{ minWidth: '180px' }}>Name</th>
+                <th style={{ minWidth: '180px' }}>Email</th>
+                <th style={{ minWidth: '120px' }}>Phone</th>
+                <th style={{ minWidth: '100px' }}>Experience</th>
+                <th style={{ minWidth: '320px' }}>Skills</th>
+                <th style={{ minWidth: '150px' }}>Location</th>
+                <th style={{ minWidth: '120px' }}>Status</th>
+                <th style={{ minWidth: '180px' }}>Notes</th>
+                <th style={{ minWidth: '100px' }}>Actions</th>
               </tr>
             </thead>
             <tbody>
